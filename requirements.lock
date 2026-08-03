@@ -1,0 +1,27 @@
+# Direct dependencies verified for the 1.0.0 release.
+altair==6.2.2
+fastapi==0.141.1
+httpx==0.28.1
+matplotlib==3.11.1
+numpy==2.4.6
+pandas==2.3.3
+pyarrow==23.0.1
+pydantic==2.13.4
+pydeck==0.9.3
+pyproj==3.7.2
+PyYAML==6.0.3
+rasterio==1.4.4
+scikit-learn==1.9.0
+scipy==1.17.1
+streamlit==1.60.0
+torch==2.13.0
+typer==0.27.1
+uvicorn==0.52.1
+xgboost==3.2.0
+
+# Development and verification tools.
+mypy==2.3.0
+pandas-stubs==2.3.3.260113
+pytest==9.1.1
+ruff==0.16.1
+types-PyYAML==6.0.12.20260724

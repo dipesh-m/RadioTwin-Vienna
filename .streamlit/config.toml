@@ -1,0 +1,13 @@
+# Pinned to light so the coverage colours, the basemap and the chart ink are one fixed set
+# rather than two that both have to be checked. Streamlit's default accent is #ff4b4b, which
+# measures 2.94:1 against the sidebar and fails the 4.5:1 threshold on slider labels; this blue
+# comes from the ramp the figures use and measures 5.9:1.
+[theme]
+base = "light"
+primaryColor = "#1c5cab"
+
+[theme.sidebar]
+textColor = "#26292e"
+
+[client]
+toolbarMode = "minimal"

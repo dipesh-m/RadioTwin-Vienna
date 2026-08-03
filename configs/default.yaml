@@ -1,0 +1,30 @@
+paths:
+  raw: data/raw
+  processed: data/processed
+  models: models
+  reports: reports
+
+data:
+  # Repeated drive-test observations are collapsed onto a 20 m receiver grid.
+  receiver_grid_m: 20
+  # The four splits are whole 250 m tiles, so no location is shared between them.
+  split_tile_m: 250
+  profile_points: 64
+  min_distance_m: 5
+  max_distance_m: 30000
+  seed: 42
+
+training:
+  epochs: 60
+  batch_size: 512
+  patience: 8
+  learning_rate: 0.001
+  hidden_dim: 192
+  dropout: 0.15
+  weight_decay: 0.0001
+  workers: 0
+  seeds: [42, 43, 44]
+  xgb_estimators: 1200
+
+radio_map:
+  max_points: 20000

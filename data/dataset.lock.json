@@ -1,0 +1,17 @@
+{
+  "concept_doi": "10.5281/zenodo.18322065",
+  "concept_record_id": "18322065",
+  "record_id": "21372657",
+  "declared_version": "v1.0.5",
+  "filename": "Vienna-full-4G-5G-dataset-v1.0.5.zip",
+  "size_bytes": 754313354,
+  "checksum": {
+    "algorithm": "md5",
+    "value": "499b361b39f2a56e33d702f600553210"
+  },
+  "publication_date": "2026-07-15",
+  "download_url": "https://zenodo.org/api/records/21372657/files/Vienna-full-4G-5G-dataset-v1.0.5.zip/content",
+  "record_url": "https://zenodo.org/records/21372657",
+  "resolved_at_utc": "2026-08-01T00:00:00Z",
+  "resolution": "latest public release returned by the Zenodo records API"
+}

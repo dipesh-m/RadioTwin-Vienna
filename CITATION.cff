@@ -1,0 +1,32 @@
+cff-version: 1.2.0
+title: "RadioTwin Vienna"
+message: "If you use this software, please cite it and the underlying dataset."
+type: software
+authors:
+  - family-names: Mann
+    given-names: Dipesh
+abstract: >-
+  Environment-aware LTE and 5G NR signal-strength prediction for Vienna, trained on public
+  TU Wien drive-test measurements and a 1 m terrain and building model, with spatially
+  isolated evaluation, calibrated prediction intervals and per-beam 5G coverage.
+keywords:
+  - radio propagation
+  - 5G NR
+  - LTE
+  - machine learning
+  - geospatial
+license: MIT
+version: "1.0.0"
+references:
+  - type: dataset
+    title: "Vienna 4G/5G Drive-Test Dataset"
+    authors:
+      - family-names: Wiedner
+        given-names: Wilfried
+        affiliation: TU Wien
+        orcid: "https://orcid.org/0009-0007-5247-715X"
+    doi: "10.5281/zenodo.21372657"
+    license: CC-BY-4.0
+    notes: >-
+      Version 1.0.5. Concept DOI 10.5281/zenodo.18322065. City model derived from
+      Stadtvermessung Wien open data.
